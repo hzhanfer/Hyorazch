@@ -51,7 +51,7 @@ $(HYOR): $(OFILES)
 
 install: $(HYOR)
 	$(INSTALL) -Dm755 $(HYOR) $(DESTDIR)$(BINDIR)/$(HYOR)
-	‎$(LN) -sf $(HYOR) $(DESTDIR)$(BINDIR)/$(HYOR_VERSIONED)
+	$(LN) -sf $(HYOR) $(DESTDIR)$(BINDIR)/$(HYOR_VERSIONED)
 
 uninstall:
 	$(RM) -f $(DESTDIR)$(BINDIR)/$(HYOR)
